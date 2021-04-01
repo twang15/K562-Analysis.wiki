@@ -65,6 +65,7 @@ To resolve it,
 * password
 * duo code
 * jupyter notebook --no-browser --port=8848
+* in another new terminal (either Xquartz xterm or standalone iTerm2), ssh  -L 8848:localhost:8848 taowang9@171.67.92.59
 
 Maybe open a new i-term can also solve this problem.
 
