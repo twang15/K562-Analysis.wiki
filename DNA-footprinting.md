@@ -25,6 +25,27 @@ alias pip='pip3'
 * * install.packages('IRkernel')
 * * IRkernel::installspec(user = TRUE)
 
+### Install R kernel for Jupyter
+1. wget https://cran.rstudio.com/src/base/R-4/R-4.0.5.tar.gz
+tar xvf R-4.0.5.tar.gz
+mkdir $HOME/tools
+wget https://sourceforge.net/projects/pcre/files/pcre2/10.36/pcre2-10.36.tar.gz
+tar xvf pcre2-10.36.tar.gz
+cd pcre2-10.36
+./configure --prefix=$HOME/tools
+make -j10
+make install
+cd ../R-4.0.5
+./configure --prefix=$HOME/tools/ --with-pcre1=$HOME/tools/
+make -j20
+make install
+2. export PATH=$HOME/tools/bin:$PATH
+3. [install IRkernel](https://irkernel.github.io/installation/)
+R
+install.packages('IRkernel')
+IRkernel::installspec()
+4. Ready to use it in Jupyter notebook
+
 ### On-demand Desktop
 1. Install VPN: https://uit.stanford.edu/service/vpn
 2. Login VPN with SUNET ID and password, Duo authentication code
