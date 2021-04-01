@@ -70,7 +70,7 @@ To resolve it,
 
 Maybe open a new i-term can also solve this problem.
 
-### On-demand Desktop
+### [On-demand Desktop](https://github.com/nicolerg/resources/blob/master/scg_primer.md#software-modules-on-scg)
 1. Install VPN: https://uit.stanford.edu/service/vpn
 2. Login VPN with SUNET ID and password, Duo authentication code
 3. Go to https://ondemand.scg.stanford.edu
