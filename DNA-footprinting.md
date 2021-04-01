@@ -1,3 +1,15 @@
+### [How to set up Jupyter notebook on a cluster](https://www.blopig.com/blog/2018/03/running-jupyter-notebook-on-a-remote-server-via-ssh/)
+0. Login to a SCG node: ssh taowang9@login.scg.stanford.edu
+1. Find out the IP address of the node you are on with the following command:
+* ifconfig | grep "inet\b " | sed -n "2p" | awk '{print $2}' gives me 171.67.92.56
+2. On the cluster node, run _**jupyter notebook --no-browser --port=8848**_ &
+* 8848 is the port for Jupiter notebook to listen (expecting request). You can pick a new one unoccupied by other service.
+3. On you laptop, run _**ssh -N -f -L 8848:localhost:8848 taowang9@171.67.92.56**_ to establish the ssh tunnel between your laptop and the cluster node
+4. On you laptop, enter _**http://localhost:8848/tree**_ to your browser to send a Jupyter notebook request to the local port 8848, which will be tunneled by ssh on its port 22 to the remote cluster's 8848 port, where the Jupyter notebook server is listening.
+5. step 4 will pop up a webpage asking for token, which could be retrieved from the output of step 2. After inputing the token, you will be able to use remote jupyter notebook
+
+### [Running a Jupyter notebook on a Slurm Cluster](http://www.utkuevci.com/notes/port-forwarding/)
+
 ### DNA foot printing
 ### DNA-seq
 ### Atac-seq
