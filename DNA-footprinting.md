@@ -46,6 +46,28 @@ install.packages('IRkernel')
 IRkernel::installspec()
 4. Ready to use it in Jupyter notebook
 
+You may experience the following error:
+
+[I 01:08:51.455 NotebookApp] Adapting from protocol version 5.0 (kernel 10b8352e-3c9c-4f6e-b4a5-2deb2d3370f5) to 5.3 (client).
+Error in .External2(C_X11, paste0("png::", filename), g$width, g$height,  :
+  unable to start device PNG
+Calls: <Anonymous> ... evaluate -> dev.new -> do.call -> <Anonymous> -> ok_device
+In addition: Warning message:
+In ok_device(filename, ...) : unable to open connection to X11 display ''
+Execution halted
+
+To resolve it, 
+* brew install xquartz
+* launch xquartz
+* open Application/terminal
+* source ~/.bashrc
+* scg
+* password
+* duo code
+* jupyter notebook --no-browser --port=8848
+
+Maybe open a new i-term can also solve this problem.
+
 ### On-demand Desktop
 1. Install VPN: https://uit.stanford.edu/service/vpn
 2. Login VPN with SUNET ID and password, Duo authentication code
