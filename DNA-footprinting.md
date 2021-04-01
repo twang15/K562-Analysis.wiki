@@ -10,6 +10,12 @@
 
 ### [Running a Jupyter notebook on a Slurm Cluster](http://www.utkuevci.com/notes/port-forwarding/)
 
+### On-demand Desktop
+1. Install VPN: https://uit.stanford.edu/service/vpn
+2. Login VPN with SUNET ID and password, Duo authentication code
+3. Go to https://ondemand.scg.stanford.edu
+4. Select Jupyter notebook / IGV / Studio / etc...
+
 ### DNA foot printing
 ### DNA-seq
 ### Atac-seq
