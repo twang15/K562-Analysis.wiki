@@ -57,6 +57,7 @@ In ok_device(filename, ...) : unable to open connection to X11 display ''
 Execution halted
 
 To resolve it, 
+* disconnect your laptop from all sessions to a destiny cluster node (otherwise, xquartz may be confused where to forward output)
 * brew install xquartz
 * launch xquartz
 * open Application/terminal
