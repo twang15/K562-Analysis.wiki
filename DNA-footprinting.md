@@ -10,6 +10,21 @@
 
 ### [Running a Jupyter notebook on a Slurm Cluster](http://www.utkuevci.com/notes/port-forwarding/)
 
+### Enable R in Jupyter notebook on SCG
+1. use pyenv to manage different python versions
+2. check the pip
+[taowang9@smsh11dsu-srcf-d15-36 ~]$ which pip
+alias pip='pip3'
+	~/.pyenv/shims/pip3
+3. [install software](https://developers.refinitiv.com/en/article-catalog/article/setup-jupyter-notebook-r)
+* pip install jupyter
+* module load R/4.0.3
+* module load anaconda/3_5.0.1_20180125
+* conda install -c r r-irkernel
+* R #run a R session
+* * install.packages('IRkernel')
+* * IRkernel::installspec(user = TRUE)
+
 ### On-demand Desktop
 1. Install VPN: https://uit.stanford.edu/service/vpn
 2. Login VPN with SUNET ID and password, Duo authentication code
