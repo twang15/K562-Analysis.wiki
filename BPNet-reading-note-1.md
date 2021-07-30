@@ -13,4 +13,6 @@ in enhancer regions.
 
 ![somatic mutation](https://ib.bioninja.com.au/_Media/somatic-vs-germline_med.jpeg)
 
-4. 
+4. Cooperative TF binding: TF complex
+* direct binding: TF binds directly to DNA
+* indirect binding: TF binds another TF which binds DNA
