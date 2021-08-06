@@ -16,3 +16,9 @@ in enhancer regions.
 4. Cooperative TF binding: TF complex
 * direct binding: TF binds directly to DNA
 * indirect binding: TF binds another TF which binds DNA
+
+### [Keynote: 02/2020, Deep Learning at Base-Resolution Reveals Motif Syntax](https://www.youtube.com/watch?v=3V04bjyYWBM)
+1. Goal: learn predictive patterns from raw DNA sequences
+* Output: Binary, Yes (1) / No (0), is TF bound?
+* Input: 4*L matrix, each column is one-hot encoding for a nucleotide.
+
