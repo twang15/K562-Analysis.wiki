@@ -48,7 +48,7 @@ in enhancer regions.
 
 <img src=https://github.com/twang15/K562-Analysis/blob/9d2e3ad48b6de4b3c70fb9aabe3ae701dd1116f5/TF-shape-and-total-count.png width="50%" height="50%">
 
-TF footprint shape is largerly driven by TF-DNA contact with local sequence. Hence, profile 'shapes' can be predicted extremely accurately by local sequence alone. 
+TF footprint shape is largerly driven by TF-DNA contact with local sequence. **Hence, profile 'shapes' can be predicted extremely accurately by local sequence alone.** 
 * what are profile shapes? Peak/valley?
 * does TF shapes is a metric of relative TF binding strength?
 
@@ -56,4 +56,7 @@ Chromatin state + distal interactions contribute to total strength of measured l
 * what is chromatin state?
 * what is distal?
 * what interactions do they have?
-* is total strength determined by total counts? is it an absolute metric of TF binding?
+* is total strength of occupancy determined by total counts? is it an absolute metric of TF binding?
+
+
+### [Interpretation: DeepLift](https://arxiv.org/abs/1704.02685)
