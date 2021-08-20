@@ -63,3 +63,10 @@ Chromatin state + distal interactions contribute to total strength of measured l
 1. Step 1: Take any DNA sequence as input and predict the profile
 2. Step 2: take the predicted profile and back propagate it through the NN to get the contribution of each neuron in each layer all the way back down to the input and get a contribution score for every uncleotide in the input sequence, telling you how much it contributes to that output.
 3. A profile-wide importance score
+
+### TF cooperativity
+![TF-cooperativity-1.pdf](https://github.com/twang15/K562-Analysis/files/7022637/TF-cooperativity-1.pdf)
+![TF-cooperativity-2.pdf](https://github.com/twang15/K562-Analysis/files/7022724/TF-cooperativity-2.pdf)
+![summary.pdf](https://github.com/twang15/K562-Analysis/files/7022958/summary.pdf)
+![caveat.pdf](https://github.com/twang15/K562-Analysis/files/7023021/caveat.pdf)
+![kipio.pdf](https://github.com/twang15/K562-Analysis/files/7023076/kipio.pdf)
