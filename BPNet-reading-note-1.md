@@ -60,3 +60,6 @@ Chromatin state + distal interactions contribute to total strength of measured l
 
 
 ### [Interpretation: DeepLift](https://arxiv.org/abs/1704.02685)
+1. Step 1: Take any DNA sequence as input and predict the profile
+2. Step 2: take the predicted profile and back propagate it through the NN to get the contribution of each neuron in each layer all the way back down to the input and get a contribution score for every uncleotide in the input sequence, telling you how much it contributes to that output.
+3. A profile-wide importance score
